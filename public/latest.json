@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "source_page": "https://tourismanalytics.com/aruba-statistics.html",
-  "source_image": "https://tourismanalytics.com/uploads/1/2/0/4/120443739/ahata-oct-2026_orig.png",
-  "report": "Aruba Hotel Performance YTD 2026 October",
+  "source_image": "https://tourismanalytics.weebly.com/uploads/1/2/0/4/120443739/ahata-august-26_orig.png",
+  "report": "Aruba Hotel Performance YTD 2026 August",
   "monthly": [
     {
       "Year": 2025,
@@ -169,16 +169,16 @@
     {
       "Year": 2026,
       "Month": "YTD",
-      "Occupancy": 0.78,
-      "ADR": 449.23,
-      "RevPAR": 350.39
+      "Occupancy": 0.788,
+      "ADR": 465.93,
+      "RevPAR": 367.34
     },
     {
       "Year": 2025,
       "Month": "YTD",
-      "Occupancy": 0.76,
-      "ADR": 401.32,
-      "RevPAR": 305.09
+      "Occupancy": 0.786,
+      "ADR": 413.96,
+      "RevPAR": 325.47
     }
   ]
 }
